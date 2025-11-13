@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS Finder files
+.DS_Store
+
+# Project-specific artifacts
+INSTRUCTIONS.txt
+output/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+
